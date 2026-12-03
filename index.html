@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10152f">
 <title>NAJIYA ROYAL TENT HOUSE</title>
+
 <style>
 *{box-sizing:border-box}
 :root{
@@ -14,21 +15,34 @@
 }
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+
 header{
  background:linear-gradient(120deg,#10152f,#302052,#202c5c);
- color:white;text-align:center;padding:28px 15px;
+ color:white;text-align:center;padding:20px 15px;
  border-bottom:4px solid var(--gold)
 }
-.logo{
- width:68px;height:68px;margin:0 auto 10px;border:2px solid var(--gold);
- border-radius:50%;display:flex;align-items:center;justify-content:center;
- color:var(--gold);font-size:29px;font-weight:bold;box-shadow:0 0 24px #f2c96d55
+
+/* NRTH LOGO - TOP AND FOOTER */
+.brand-logo{
+ display:block;
+ width:150px;
+ max-width:65%;
+ height:auto;
+ margin:0 auto 8px;
+ filter:drop-shadow(0 4px 9px #0008)
+}
+.footer-logo{
+ width:230px;
+ max-width:75%;
+ margin:0 auto 18px
 }
 header h1{color:var(--gold);font-size:clamp(25px,5vw,39px);margin:0;letter-spacing:1px}
 header p{margin:7px 0 0;color:#f4e8ca;font-size:17px}
+
 nav{position:sticky;top:0;z-index:20;background:#141a38;padding:9px 5px;text-align:center;box-shadow:0 4px 15px #0002}
 nav a{display:inline-block;color:white;text-decoration:none;padding:7px 10px;margin:3px;border-radius:22px;font-size:14px;font-weight:bold}
 nav a:hover{background:var(--gold);color:#171b32}
+
 .hero{
  text-align:center;color:white;padding:72px 17px 65px;
  background:radial-gradient(circle at 85% 15%,#8d5a9b88,transparent 30%),linear-gradient(135deg,#10152f,#342052,#202c5c)
@@ -36,10 +50,12 @@ nav a:hover{background:var(--gold);color:#171b32}
 .hero-tag{display:inline-block;color:var(--gold);border:1px solid #f2c96d99;border-radius:30px;padding:5px 17px;font-size:13px;letter-spacing:2px;font-weight:bold}
 .hero h2{font-size:clamp(32px,6vw,49px);line-height:1.2;color:var(--gold);margin:18px auto;max-width:850px}
 .hero p{max-width:700px;margin:0 auto 24px;font-size:18px}
+
 .btn{display:inline-block;border:0;cursor:pointer;padding:13px 21px;margin:6px 4px;border-radius:30px;background:linear-gradient(135deg,#ffe39a,#dba83e);color:#172044;font-size:16px;font-weight:bold;text-decoration:none;box-shadow:0 5px 14px #0002}
 .btn-blue{background:linear-gradient(135deg,#344a8c,#17244f);color:white}
 .btn-green{background:linear-gradient(135deg,#25d366,#128c48);color:white}
 .btn-light{background:#edf0fa;color:#26335c;box-shadow:none;border:1px solid #d9deec}
+
 section{max-width:1100px;margin:auto;padding:43px 16px}
 .heading{text-align:center;color:#182650;font-size:clamp(27px,5vw,37px);margin:0 0 10px}
 .subheading{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:700px}
@@ -60,10 +76,19 @@ textarea{min-height:90px;resize:vertical}
 .booking{padding:15px;margin:12px 0;background:#f8f9fd;border:1px solid #e6e9f2;border-radius:12px}
 .small{font-size:13px;color:#778096}
 .hidden{display:none!important}
-footer{background:linear-gradient(120deg,#10152f,#302052);color:white;text-align:center;padding:30px 15px;border-top:4px solid var(--gold)}
+
+footer{
+ background:linear-gradient(120deg,#10152f,#302052);
+ color:white;text-align:center;padding:35px 15px;
+ border-top:4px solid var(--gold)
+}
 footer strong{color:var(--gold);font-size:21px}
+.footer-details{line-height:2;font-size:16px}
+
 @media(max-width:600px){
- header{padding:23px 12px}
+ header{padding:20px 12px}
+ .brand-logo{width:125px}
+ .footer-logo{width:190px}
  nav{padding:7px 3px}
  nav a{font-size:12px;padding:6px 7px;margin:2px}
  .hero{padding:54px 14px}
@@ -75,10 +100,28 @@ footer strong{color:var(--gold);font-size:21px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">NR</div>
+ <!-- TOP NRTH LOGO -->
+ <svg class="brand-logo" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NRTH Najiya Royal Tent House Logo">
+  <defs>
+   <linearGradient id="goldTop" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff1a6"/>
+    <stop offset=".45" stop-color="#f2c96d"/>
+    <stop offset="1" stop-color="#b87918"/>
+   </linearGradient>
+  </defs>
+  <path d="M250 12 L270 47 L310 27 L315 65 L355 54 L350 91 L395 91 L375 125 L125 125 L105 91 L150 91 L145 54 L185 65 L190 27 L230 47 Z" fill="url(#goldTop)" stroke="#8b5510" stroke-width="5"/>
+  <path d="M250 22 L260 52 L290 42 L290 76 L330 72 L315 105 L185 105 L170 72 L210 76 L210 42 L240 52 Z" fill="#25103d" stroke="#ffe39a" stroke-width="3"/>
+  <path d="M75 130 Q250 95 425 130 L450 220 Q250 255 50 220 Z" fill="#17102f" stroke="url(#goldTop)" stroke-width="10"/>
+  <text x="250" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="url(#goldTop)" stroke="#7b4b0c" stroke-width="2">NRTH</text>
+  <path d="M95 211 Q250 235 405 211" fill="none" stroke="#f2c96d" stroke-width="5"/>
+  <text x="250" y="250" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#f2c96d">NAJIYA ROYAL</text>
+  <text x="250" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#ffffff">TENT HOUSE</text>
+ </svg>
+
  <h1>NAJIYA ROYAL TENT HOUSE</h1>
  <p>हर खुशी के मौके को बनाएं यादगार</p>
 </header>
@@ -112,43 +155,33 @@ footer strong{color:var(--gold);font-size:21px}
  <h2 class="heading">हमारी सर्विस और कैटेगरी</h2>
  <p class="subheading">अपनी जरूरत के अनुसार सर्विस चुनें और बुकिंग करें।</p>
  <div class="grid">
-
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800"
-    alt="Tent and wedding event" loading="lazy"
-    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800'">
+   <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800" alt="Tent and wedding event" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800'">
    <h3>1. Tent House & Decoration</h3>
    <p>शामियाना, वाटरप्रूफ तिरपाल, पर्दे, कनात, कुर्सी, टेबल, कारपेट, दरी, पंखे और लाइटिंग।</p>
    <button class="btn" onclick="choose('Tent House & Decoration')">बुक करें</button>
   </div>
 
   <div class="card">
-   <img id="bartanPhoto"
-    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
-    alt="Bartan and catering equipment" loading="lazy">
+   <img id="bartanPhoto" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Bartan and catering equipment" loading="lazy">
    <h3>2. Bartan & Catering Equipment</h3>
    <p>थाली, प्लेट, कटोरी, गिलास, चम्मच, ट्रे, जग, देग, भगोना, कड़ाही और गैस चूल्हा।</p>
    <button class="btn" onclick="choose('Bartan & Catering Equipment')">बुक करें</button>
   </div>
 
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800"
-    alt="Wedding decoration" loading="lazy"
-    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800'">
+   <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800" alt="Wedding decoration" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800'">
    <h3>3. Wedding Home Decoration</h3>
    <p>गेट, दरवाजा, कमरा, बेड, फूलों की सजावट, झालर, फेयरी लाइट और वेलकम बोर्ड।</p>
    <button class="btn" onclick="choose('Wedding Home Decoration')">बुक करें</button>
   </div>
 
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800"
-    alt="DJ and lighting" loading="lazy"
-    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800'">
+   <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800" alt="DJ and lighting" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800'">
    <h3>4. DJ, Generator & Lighting</h3>
    <p>DJ, स्पीकर, मिक्सर, माइक, स्टेज लाइट, लेजर लाइट, जनरेटर और बैकअप उपकरण।</p>
    <button class="btn" onclick="choose('DJ, Generator & Lighting')">बुक करें</button>
   </div>
-
  </div>
 </section>
 
@@ -188,7 +221,6 @@ footer strong{color:var(--gold);font-size:21px}
 
   <label>कुल बुकिंग कीमत (₹) *</label>
   <input id="total" type="number" min="1" required placeholder="कुल कीमत">
-
   <div class="notice" id="calculation">कुल कीमत डालने पर 20% एडवांस और 80% बाकी रकम दिखाई जाएगी।</div>
   <button class="btn" type="submit">बुकिंग जमा करें</button>
  </form>
@@ -252,18 +284,38 @@ footer strong{color:var(--gold);font-size:21px}
 </section>
 
 <footer>
- <strong>NAJIYA ROYAL TENT HOUSE</strong><br>
- Owner: NUREALAM<br>
- Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India<br>
- Phone / WhatsApp: +91 7043551103<br>
- © 2026 All Rights Reserved
+ <!-- SAME NRTH LOGO AT BOTTOM -->
+ <svg class="brand-logo footer-logo" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NRTH Najiya Royal Tent House Logo">
+  <defs>
+   <linearGradient id="goldBottom" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff1a6"/>
+    <stop offset=".45" stop-color="#f2c96d"/>
+    <stop offset="1" stop-color="#b87918"/>
+   </linearGradient>
+  </defs>
+  <path d="M250 12 L270 47 L310 27 L315 65 L355 54 L350 91 L395 91 L375 125 L125 125 L105 91 L150 91 L145 54 L185 65 L190 27 L230 47 Z" fill="url(#goldBottom)" stroke="#8b5510" stroke-width="5"/>
+  <path d="M250 22 L260 52 L290 42 L290 76 L330 72 L315 105 L185 105 L170 72 L210 76 L210 42 L240 52 Z" fill="#25103d" stroke="#ffe39a" stroke-width="3"/>
+  <path d="M75 130 Q250 95 425 130 L450 220 Q250 255 50 220 Z" fill="#17102f" stroke="url(#goldBottom)" stroke-width="10"/>
+  <text x="250" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="url(#goldBottom)" stroke="#7b4b0c" stroke-width="2">NRTH</text>
+  <path d="M95 211 Q250 235 405 211" fill="none" stroke="#f2c96d" stroke-width="5"/>
+  <text x="250" y="250" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#f2c96d">NAJIYA ROYAL</text>
+  <text x="250" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#ffffff">TENT HOUSE</text>
+ </svg>
+
+ <strong>NAJIYA ROYAL TENT HOUSE</strong>
+ <div class="footer-details">
+  Owner: NUREALAM<br>
+  Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India<br>
+  Phone / WhatsApp: +91 7043551103<br>
+  © 2026 All Rights Reserved
+ </div>
 </footer>
 
 <script>
 const PHONE="917043551103";
 const KEY="najiya_royal_bookings";
 
-/* बर्तन वाली फोटो के लिए पक्का वैकल्पिक चित्र */
+/* बर्तन वाली फोटो के लिए वैकल्पिक चित्र */
 const bartanFallback =
 "data:image/svg+xml;charset=UTF-8,"+
 encodeURIComponent(`
@@ -422,45 +474,4 @@ function findBooking(){
 function cancelBooking(){
  const id=document.getElementById("cancelId").value.trim();
  const data=getBookings();
- const index=data.findIndex(b=>b.id===id);
- const out=document.getElementById("cancelResult");
- if(!id){out.innerHTML="पहले Booking ID डालें।";return;}
- if(index<0){out.innerHTML="इस डिवाइस में यह Booking ID नहीं मिली।";return;}
-
- const today=new Date();
- today.setHours(0,0,0,0);
- const eventDay=new Date(data[index].date+"T00:00:00");
- const days=Math.floor((eventDay-today)/86400000);
-
- if(days<5){
-  out.innerHTML="कैंसिलेशन अनुरोध के लिए कार्यक्रम में कम-से-कम 5 दिन बाकी होने चाहिए।";
-  return;
- }
-
- data[index].status="Cancellation Requested";
- saveBookings(data);
- out.innerHTML="कैंसिलेशन अनुरोध दर्ज किया गया। WhatsApp पर विवरण भेजें।";
-
- const msg="Cancellation Request\nBooking ID: "+id+
- "\nCustomer: "+data[index].name+
- "\nEvent Date: "+data[index].date;
- window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg),"_blank");
-}
-document.getElementById("photoInput").addEventListener("change",function(){
- const file=this.files[0];
- if(!file)return;
- const img=document.getElementById("preview");
- img.src=URL.createObjectURL(file);
- img.classList.remove("hidden");
-});
-
-const dateInput=document.getElementById("eventDate");
-const localToday=new Date();
-const dateString=localToday.getFullYear()+"-"+
- String(localToday.getMonth()+1).padStart(2,"0")+"-"+
- String(localToday.getDate()).padStart(2,"0");
-dateInput.min=dateString;
-calculate();
-</script>
-</body>
-</html>
+ const index
