@@ -8,15 +8,9 @@
 <style>
 *{box-sizing:border-box}
 :root{
- --navy:#10152f;
- --blue:#202c5c;
- --purple:#54266f;
- --gold:#f2c96d;
- --gold2:#d9a83e;
- --bg:#f5f4fa;
- --ink:#20243a;
- --muted:#70778b;
- --white:#fff;
+ --navy:#10152f;--blue:#202c5c;--purple:#54266f;
+ --gold:#f2c96d;--gold2:#d9a83e;--bg:#f5f4fa;
+ --ink:#20243a;--muted:#70778b
 }
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
@@ -26,102 +20,47 @@ header{
  border-bottom:4px solid var(--gold)
 }
 .logo{
- width:68px;height:68px;margin:0 auto 10px;
- border:2px solid var(--gold);border-radius:50%;
- display:flex;align-items:center;justify-content:center;
- color:var(--gold);font-size:29px;font-weight:bold;
- box-shadow:0 0 24px #f2c96d55
+ width:68px;height:68px;margin:0 auto 10px;border:2px solid var(--gold);
+ border-radius:50%;display:flex;align-items:center;justify-content:center;
+ color:var(--gold);font-size:29px;font-weight:bold;box-shadow:0 0 24px #f2c96d55
 }
 header h1{color:var(--gold);font-size:clamp(25px,5vw,39px);margin:0;letter-spacing:1px}
 header p{margin:7px 0 0;color:#f4e8ca;font-size:17px}
-nav{
- position:sticky;top:0;z-index:20;background:#141a38;
- padding:9px 5px;text-align:center;box-shadow:0 4px 15px #0002
-}
-nav a{
- display:inline-block;color:white;text-decoration:none;
- padding:7px 10px;margin:3px;border-radius:22px;
- font-size:14px;font-weight:bold
-}
+nav{position:sticky;top:0;z-index:20;background:#141a38;padding:9px 5px;text-align:center;box-shadow:0 4px 15px #0002}
+nav a{display:inline-block;color:white;text-decoration:none;padding:7px 10px;margin:3px;border-radius:22px;font-size:14px;font-weight:bold}
 nav a:hover{background:var(--gold);color:#171b32}
 .hero{
- position:relative;overflow:hidden;text-align:center;color:white;
- padding:72px 17px 65px;
- background:radial-gradient(circle at 85% 15%,#8d5a9b88,transparent 30%),
- linear-gradient(135deg,#10152f,#342052,#202c5c)
+ text-align:center;color:white;padding:72px 17px 65px;
+ background:radial-gradient(circle at 85% 15%,#8d5a9b88,transparent 30%),linear-gradient(135deg,#10152f,#342052,#202c5c)
 }
-.hero:before{
- content:"";position:absolute;width:250px;height:250px;
- border:1px solid #f2c96d55;border-radius:50%;top:-130px;right:-90px
-}
-.hero-tag{
- display:inline-block;color:var(--gold);
- border:1px solid #f2c96d99;border-radius:30px;
- padding:5px 17px;font-size:13px;letter-spacing:2px;font-weight:bold
-}
-.hero h2{
- font-size:clamp(32px,6vw,49px);line-height:1.2;
- color:var(--gold);margin:18px auto;max-width:850px
-}
+.hero-tag{display:inline-block;color:var(--gold);border:1px solid #f2c96d99;border-radius:30px;padding:5px 17px;font-size:13px;letter-spacing:2px;font-weight:bold}
+.hero h2{font-size:clamp(32px,6vw,49px);line-height:1.2;color:var(--gold);margin:18px auto;max-width:850px}
 .hero p{max-width:700px;margin:0 auto 24px;font-size:18px}
-.btn{
- display:inline-block;border:0;cursor:pointer;
- padding:13px 21px;margin:6px 4px;border-radius:30px;
- background:linear-gradient(135deg,#ffe39a,#dba83e);
- color:#172044;font-size:16px;font-weight:bold;
- text-decoration:none;box-shadow:0 5px 14px #0002
-}
-.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn{display:inline-block;border:0;cursor:pointer;padding:13px 21px;margin:6px 4px;border-radius:30px;background:linear-gradient(135deg,#ffe39a,#dba83e);color:#172044;font-size:16px;font-weight:bold;text-decoration:none;box-shadow:0 5px 14px #0002}
 .btn-blue{background:linear-gradient(135deg,#344a8c,#17244f);color:white}
 .btn-green{background:linear-gradient(135deg,#25d366,#128c48);color:white}
 .btn-light{background:#edf0fa;color:#26335c;box-shadow:none;border:1px solid #d9deec}
 section{max-width:1100px;margin:auto;padding:43px 16px}
-.heading{
- text-align:center;color:#182650;
- font-size:clamp(27px,5vw,37px);margin:0 0 10px
-}
+.heading{text-align:center;color:#182650;font-size:clamp(27px,5vw,37px);margin:0 0 10px}
 .subheading{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:700px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:20px}
-.card,.panel,form{
- background:white;border:1px solid #ececf3;border-radius:19px;
- padding:20px;box-shadow:0 8px 24px #1826500d
-}
+.card,.panel,form{background:white;border:1px solid #ececf3;border-radius:19px;padding:20px;box-shadow:0 8px 24px #1826500d}
 .card{overflow:hidden}
-.card img{
- display:block;width:100%;height:185px;object-fit:cover;
- border-radius:13px;background:#e7e8ef
-}
-.card h3{color:#26386c;font-size:21px;margin:13px 0 6px}
+.card img{display:block;width:100%;height:185px;object-fit:cover;border-radius:13px;background:#e7e8ef}
+.card h3{color:#26386c;font-size:20px;margin:13px 0 6px}
 .card p{margin:5px 0 12px;color:#596176}
-.card .btn{margin-top:8px}
-.feature{
- text-align:center;padding:22px;background:white;border-radius:16px;
- border:1px solid #eee;box-shadow:0 5px 18px #1826500a
-}
+.feature{text-align:center;padding:22px;background:white;border-radius:16px;border:1px solid #eee;box-shadow:0 5px 18px #1826500a}
 .feature .symbol{font-size:32px}
 .feature h3{margin:5px;color:#26386c}
 label{display:block;font-weight:bold;margin:12px 0 5px;color:#27365f}
-input,select,textarea{
- width:100%;padding:14px;border:1px solid #ccd2e0;
- border-radius:11px;font-size:16px;background:#fff;color:#20243a
-}
+input,select,textarea{width:100%;padding:14px;border:1px solid #ccd2e0;border-radius:11px;font-size:16px;background:#fff;color:#20243a}
 input:focus,select:focus,textarea:focus{outline:2px solid #f2c96d88;border-color:#d9a83e}
 textarea{min-height:90px;resize:vertical}
-.notice{
- background:#fff6df;border-left:5px solid var(--gold2);
- padding:15px;border-radius:9px;margin:15px 0;color:#44391f
-}
-.booking{
- padding:15px;margin:12px 0;background:#f8f9fd;
- border:1px solid #e6e9f2;border-radius:12px
-}
+.notice{background:#fff6df;border-left:5px solid var(--gold2);padding:15px;border-radius:9px;margin:15px 0;color:#44391f}
+.booking{padding:15px;margin:12px 0;background:#f8f9fd;border:1px solid #e6e9f2;border-radius:12px}
 .small{font-size:13px;color:#778096}
 .hidden{display:none!important}
-footer{
- background:linear-gradient(120deg,#10152f,#302052);
- color:white;text-align:center;padding:30px 15px;
- border-top:4px solid var(--gold)
-}
+footer{background:linear-gradient(120deg,#10152f,#302052);color:white;text-align:center;padding:30px 15px;border-top:4px solid var(--gold)}
 footer strong{color:var(--gold);font-size:21px}
 @media(max-width:600px){
  header{padding:23px 12px}
@@ -175,28 +114,36 @@ footer strong{color:var(--gold);font-size:21px}
  <div class="grid">
 
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800" alt="Tent and wedding event" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800"
+    alt="Tent and wedding event" loading="lazy"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800'">
    <h3>1. Tent House & Decoration</h3>
    <p>शामियाना, वाटरप्रूफ तिरपाल, पर्दे, कनात, कुर्सी, टेबल, कारपेट, दरी, पंखे और लाइटिंग।</p>
    <button class="btn" onclick="choose('Tent House & Decoration')">बुक करें</button>
   </div>
 
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=800" alt="Catering and food arrangement" loading="lazy">
+   <img id="bartanPhoto"
+    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+    alt="Bartan and catering equipment" loading="lazy">
    <h3>2. Bartan & Catering Equipment</h3>
    <p>थाली, प्लेट, कटोरी, गिलास, चम्मच, ट्रे, जग, देग, भगोना, कड़ाही और गैस चूल्हा।</p>
    <button class="btn" onclick="choose('Bartan & Catering Equipment')">बुक करें</button>
   </div>
 
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800" alt="Wedding decoration" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800"
+    alt="Wedding decoration" loading="lazy"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800'">
    <h3>3. Wedding Home Decoration</h3>
    <p>गेट, दरवाजा, कमरा, बेड, फूलों की सजावट, झालर, फेयरी लाइट और वेलकम बोर्ड।</p>
    <button class="btn" onclick="choose('Wedding Home Decoration')">बुक करें</button>
   </div>
 
   <div class="card">
-   <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800" alt="DJ and lighting" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800"
+    alt="DJ and lighting" loading="lazy"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800'">
    <h3>4. DJ, Generator & Lighting</h3>
    <p>DJ, स्पीकर, मिक्सर, माइक, स्टेज लाइट, लेजर लाइट, जनरेटर और बैकअप उपकरण।</p>
    <button class="btn" onclick="choose('DJ, Generator & Lighting')">बुक करें</button>
@@ -315,6 +262,45 @@ footer strong{color:var(--gold);font-size:21px}
 <script>
 const PHONE="917043551103";
 const KEY="najiya_royal_bookings";
+
+/* बर्तन वाली फोटो के लिए पक्का वैकल्पिक चित्र */
+const bartanFallback =
+"data:image/svg+xml;charset=UTF-8,"+
+encodeURIComponent(`
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#17264d"/>
+  <stop offset="1" stop-color="#70477c"/>
+ </linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+  <stop stop-color="#ffffff"/>
+  <stop offset=".45" stop-color="#b9c6d4"/>
+  <stop offset="1" stop-color="#68788e"/>
+ </linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<circle cx="400" cy="230" r="180" fill="#f2c96d" opacity=".12"/>
+<g stroke="#e8edf5" stroke-width="12" fill="url(#metal)">
+ <ellipse cx="260" cy="270" rx="135" ry="65"/>
+ <ellipse cx="260" cy="250" rx="115" ry="45" fill="#eef3f7"/>
+ <ellipse cx="520" cy="270" rx="110" ry="58"/>
+ <ellipse cx="520" cy="250" rx="90" ry="38" fill="#eef3f7"/>
+ <path d="M310 130 Q400 75 490 130 L470 210 Q400 250 330 210 Z"/>
+ <path d="M325 130 Q400 105 475 130" fill="none"/>
+ <path d="M345 110 L455 110" fill="none" stroke-width="18" stroke-linecap="round"/>
+</g>
+<g fill="#f2c96d" font-family="Arial" text-anchor="middle">
+ <text x="400" y="410" font-size="34" font-weight="bold">BARTAN &amp; CATERING</text>
+ <text x="400" y="450" font-size="23">PLATES • UTENSILS • EQUIPMENT</text>
+</g>
+</svg>`);
+
+const bartanPhoto=document.getElementById("bartanPhoto");
+bartanPhoto.addEventListener("error",function(){
+ this.onerror=null;
+ this.src=bartanFallback;
+});
 
 function getBookings(){
  try{return JSON.parse(localStorage.getItem(KEY)||"[]")}
@@ -450,6 +436,7 @@ function cancelBooking(){
   out.innerHTML="कैंसिलेशन अनुरोध के लिए कार्यक्रम में कम-से-कम 5 दिन बाकी होने चाहिए।";
   return;
  }
+
  data[index].status="Cancellation Requested";
  saveBookings(data);
  out.innerHTML="कैंसिलेशन अनुरोध दर्ज किया गया। WhatsApp पर विवरण भेजें।";
@@ -466,12 +453,14 @@ document.getElementById("photoInput").addEventListener("change",function(){
  img.src=URL.createObjectURL(file);
  img.classList.remove("hidden");
 });
+
 const dateInput=document.getElementById("eventDate");
 const localToday=new Date();
-const dateString=localToday.getFullYear()+"-"+String(localToday.getMonth()+1).padStart(2,"0")+"-"+String(localToday.getDate()).padStart(2,"0");
+const dateString=localToday.getFullYear()+"-"+
+ String(localToday.getMonth()+1).padStart(2,"0")+"-"+
+ String(localToday.getDate()).padStart(2,"0");
 dateInput.min=dateString;
 calculate();
 </script>
-
 </body>
 </html>
